@@ -1,0 +1,1 @@
+Welcome to the jira-worklog-query-plugin wiki!
