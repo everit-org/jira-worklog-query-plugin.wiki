@@ -1,7 +1,7 @@
 Examples
 # Example 1
 
-JIRA_URL/rest/jira-worklog-query/1.0.0/findWorklogs?startDate=2012-12-12&endDate=2013-01-12&user=testuser
+JIRA_URL/rest/jira-worklog-query/1.0.0-SNAPSHOT/find/worklogs?startDate=2012-12-12&endDate=2013-01-12&user=testuser
 
 It returns each worklog created by the testuser between 2012.12.12 and 2013.01.12 according to the permissions of user running the query.
 
@@ -11,7 +11,7 @@ A possible response:
 
 # Example 2
 
-JIRA_URL/rest/jira-worklog-query/1.0.0/findWorklogs?startDate=2012-12-12&group=test group&project=TEST
+JIRA_URL/rest/jira-worklog-query/1.0.0-SNAPSHOT/find/worklogs?startDate=2012-12-12&group=test group&project=TEST
 
 From 2012.12.12 till today (let the current example date be 2013.01.30), the testgroup members’ worklogs that belong to the project with the TEST key are all returned. In case the authenticated user has no permission to access the project, an empty list is returned.
 
@@ -24,3 +24,14 @@ In this example, testUser and testUser2 are members of the test group. The issue
 # Example 3
 If the authenticated user does not have permission to access the TEST project, the response is an empty list:
 \[\[]]
+
+# Example 4
+JIRA_URL/rest/jira-worklog-query/1.0.0-SNAPSHOT/find/updatedWorklogs?startDate=2012-12-12&group=test group&project=TEST
+
+During the interval between 2012.12.12 and 2013.01.12, all the worklogs modified by the testuser are returned from every project to which the user has access to.
+
+A possible response:
+
+\[\[{"id":11000,"duration":14400,"startDate":"2013-01-07T08:00:00Z","userId":"testuser","issueKey":"TEST-1"}]]
+
+The response is similar to the one in the first example, but the last worklog is missing from the response. One possible explanation for that may be that the testuser modified the worklog description to 2013.01.13. Therefore, the updateWorklogs query does not return it any longer, while a worklog query would return the results of the first example henceforward.
