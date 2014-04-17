@@ -1,5 +1,5 @@
 The worklog query can be accessed from the link below:
-http://myjira/rest/jira-worklog-query/1.1.0/find/worklogs
+http://myjira/rest/jira-worklog-query/1.1.1/find/worklogs
 
 The query returns the worklogs that belong to the specified interval. The query considers the startdate value of the worklog.
 
