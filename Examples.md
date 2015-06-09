@@ -7,16 +7,20 @@ It returns each worklog created by the testuser between 2012.12.12 and 2013.01.1
 A possible response:
 ```
 [[
-{"id":11000,
- "duration":14400,
- "startDate":"2013-01-07T08:00:00Z",
- "userId":"testuser",
- "issueKey":"TEST-1"},
-{"id":11100,
- "duration":17100,
- "startDate":"2013-01-08T08:30:00Z",
- "userId":"testuser",
- "issueKey":"TEST-1"}
+    {
+      "id":11000,
+      "duration":14400,
+      "startDate":"2013-01-07T08:00:00Z",
+      "userId":"testuser",
+      "issueKey":"TEST-1"
+    },
+    {
+      "id":11100,
+      "duration":17100,
+      "startDate":"2013-01-08T08:30:00Z",
+      "userId":"testuser",
+      "issueKey":"TEST-1"
+    }
 ]]
 ```
    Example response with added "fields=comment" parameter:
