@@ -1,8 +1,12 @@
-**_/rest/jira-worklog-query/1.2.0/find/worklogsByIssues_**
+The worklog query can be accessed from the link below:
+
+**_http://myjira/rest/jira-worklog-query/1.2.0/find/worklogsByIssues_**
 
 This function queries worklogs - filtered by the given parameters - and summarize them by issues.
 The returned issues can be filtered by a JQL expression.
-The response are paginated, with default page size of 25 issues. 
+The response are paginated, with default page size of 25 issues.
+
+GET parameters of the worklogs query:
 
 |parameter |value       |optional|description|
 |----------|------------|--------|-----------|
