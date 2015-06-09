@@ -5,6 +5,7 @@ Worklog Query Plugin is a JIRA plugin enabling its users to run worklog queries 
 * [Queries](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Queries)
  * [Querying worklogs that belong to an interval](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Querying-worklogs-that-belong-to-an-interval)
  * [Querying worklogs modified during an interval](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Querying-worklogs-modified-during-an-interval)
+ * [Summarize worked time by issues](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Summarize-worked-time-by-issues)
 * [Response](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Response)
 * [Error handling](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Error-handling)
 * [Examples](https://github.com/everit-org/jira-worklog-query-plugin/wiki/Examples)
