@@ -54,21 +54,27 @@ From 2012.12.12 till today (let the current example date be 2013.01.30), the tes
 A possible response:
 ```
 [[
-{"id":11000,
- "duration":14400,
- "startDate":"2013-01-07T08:00:00Z",
- "userId":"testuser",
- "issueKey":"TEST-1"},
-{"id":11100,
- "duration":17100,
- "startDate":"2013-01-08T08:30:00Z",
- "userId":"testuser",
- "issueKey":"TEST-1"},
-{"id":11110,
- "duration":17100,
- "startDate":"2013-01-09T08:30:00Z",
- "userId":"testUser2",
- "issueKey":"TEST-2"}
+    {
+      "id":11000,
+      "duration":14400,
+      "startDate":"2013-01-07T08:00:00Z",
+      "userId":"testuser",
+      "issueKey":"TEST-1"
+    },
+    {
+      "id":11100,
+      "duration":17100,
+      "startDate":"2013-01-08T08:30:00Z",
+      "userId":"testuser",
+      "issueKey":"TEST-1"
+    },
+    {
+      "id":11110,
+      "duration":17100,
+      "startDate":"2013-01-09T08:30:00Z",
+      "userId":"testUser2",
+      "issueKey":"TEST-2"
+    }
 ]]
 ```
 In this example, testUser and testUser2 are members of the test group. The issues with the codes TEST-1 and TEST-2 belong to the TEST project.
@@ -86,13 +92,13 @@ During the interval between 2012.12.12 and 2013.01.12, all the worklogs modified
 A possible response:
 ```
 [[
-{
- "id":11000,
- "duration":14400,
- "startDate":"2013-01-07T08:00:00Z",
- "userId":"testuser",
- "issueKey":"TEST-1"
-}
+    {
+      "id":11000,
+      "duration":14400,
+      "startDate":"2013-01-07T08:00:00Z",
+      "userId":"testuser",
+      "issueKey":"TEST-1"
+    }
 ]]
 ```
 The response is similar to the one in the first example, but the last worklog is missing from the response. One possible explanation for that may be that the testuser modified the worklog description to 2013.01.13. Therefore, the updateWorklogs query does not return it any longer, while a worklog query would return the results of the first example henceforward.
