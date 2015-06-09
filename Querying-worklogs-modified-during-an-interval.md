@@ -1,6 +1,6 @@
 The worklog query can be accessed from the link below:
 
-**_http://myjira/rest/jira-worklog-query/1.2.0/find/worklogs_**
+**_http://myjira/rest/jira-worklog-query/1.2.0/find/updatedWorklogs_**
 
 The query returns all the worklogs created and modified during the given interval. According to the logic of Jira, creation counts as modification. In the latter case, the value of the worklog update equals the value of createdate. The query considers the value of the worklog update.
 
