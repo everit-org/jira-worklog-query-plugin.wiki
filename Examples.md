@@ -102,3 +102,57 @@ A possible response:
 ]]
 ```
 The response is similar to the one in the first example, but the last worklog is missing from the response. One possible explanation for that may be that the testuser modified the worklog description to 2013.01.13. Therefore, the updateWorklogs query does not return it any longer, while a worklog query would return the results of the first example henceforward.
+
+#Example 5
+```
+JIRA_URL/rest/jira-worklog-query/1.2.0/find/worklogsByIssues?startDate=2015-01-10&endDate=2015-01-11&user=testuser
+```
+
+A possible response:
+```
+	{
+	  "startAt": 0,
+	  "maxResults": 25,
+	  "total": 2,
+	  "issues": [
+	    {
+	      "id": "13405",
+	      "self": "http://localhost:8080/rest/api/2/issue/13405",
+	      "key": "TEST-1",
+	      "timespent": 1440
+	    },
+	    {
+	      "id": "13406",
+	      "self": "http://localhost:8080/rest/api/2/issue/13406",
+	      "key": "TEST-2",
+	      "timespent": 35760
+	    }
+	  ]
+	}
+```
+
+   Example response with "fields=summary,progress" parameter:
+	
+```
+	{
+	  "startAt": 0,
+	  "maxResults": 25,
+	  "total": 1,
+	  "issues": [
+	    {
+	      "id": "13411",
+	      "self": "http://localhost:8080/rest/api/2/issue/13411",
+	      "key": "NEW-1",
+	      "fields": {
+	        "progress": {
+	          "progress": 84000,
+	          "total": 84000,
+	          "percent": 100
+	        },
+	        "summary": "new issue1"
+	      },
+	      "timespent": 67080
+	    }
+	  ]
+	}
+```
