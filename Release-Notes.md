@@ -1,3 +1,8 @@
+## Worklog Query version 1.2.1
+
+### Bugfix release:  
+* sometimes wrong startTime in worklogs result based on timezone
+
 ## Worklog Query version 1.2.0
 
 ###Improvements (/find/worklogs):  
