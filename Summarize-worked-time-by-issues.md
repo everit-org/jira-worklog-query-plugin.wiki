@@ -1,6 +1,6 @@
 The worklog query can be accessed from the link below:
 
-**_http://myjira/rest/jira-worklog-query/1.2.0/find/worklogsByIssues_**
+**_http://myjira/rest/jira-worklog-query/[REST-API-VERSION](https://github.com/everit-org/jira-worklog-query-plugin/wiki/REST-API-verison)/find/worklogsByIssues_**
 
 This function queries worklogs - filtered by the given parameters - and summarize the worked time by issues.
 The returned issues can be filtered by a JQL expression.
