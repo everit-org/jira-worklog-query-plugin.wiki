@@ -1,6 +1,6 @@
 The worklog query can be accessed from the link below:
 
-**_http://myjira/rest/jira-worklog-query/1.2.0/find/worklogs_**
+**_http://myjira/rest/jira-worklog-query/[REST-API-VERSION](https://github.com/everit-org/jira-worklog-query-plugin/wiki/REST-API-verison)/find/worklogs_**
 
 The query returns the worklogs that belong to the specified interval. The query considers the startdate value of the worklog.
 
